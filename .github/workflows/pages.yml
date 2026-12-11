@@ -17,7 +17,7 @@ concurrency:
 
 env:
   INDEX: https://raw.githubusercontent.com/mytop-project/droidtop-platforms/main/droidtop-plugins/index.json
-  REGISTRY: https://raw.githubusercontent.com/mytop-project/droidtop/main/plugin-host/src/main/kotlin/dev/droidtop/pluginhost/PluginPermissions.kt
+  REGISTRY: https://raw.githubusercontent.com/mytop-project/oniidroid/stable/plugin-host/src/main/kotlin/dev/droidtop/pluginhost/PluginPermissions.kt
 
 jobs:
   build:
